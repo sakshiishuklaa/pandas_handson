@@ -10,4 +10,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/sakshiishuklaa/pandas_handson/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1795-rearrange-products-table](https://github.com/sakshiishuklaa/pandas_handson/tree/master/1795-rearrange-products-table) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sakshiishuklaa/pandas_handson/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
