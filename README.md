@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0511-game-play-analysis-i](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0596-classes-with-at-least-5-students](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0596-classes-with-at-least-5-students) |
+| [0607-sales-person](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0607-sales-person) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sakshiishuklaa/pandas_handson/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1527-patients-with-a-condition](https://github.com/sakshiishuklaa/pandas_handson/tree/master/1527-patients-with-a-condition) |
 | [1693-daily-leads-and-partners](https://github.com/sakshiishuklaa/pandas_handson/tree/master/1693-daily-leads-and-partners) |
