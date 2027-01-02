@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0177-nth-highest-salary](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0177-nth-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0511-game-play-analysis-i) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/sakshiishuklaa/pandas_handson/tree/master/0570-managers-with-at-least-5-direct-reports) |
